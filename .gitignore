@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Additional rules added by Wesley Chiou on 2026/12/24
+
+# Android Studio local project settings
+/.idea
+
+# Build output directories
+**/build/
+
+# Android signing keystore files
+*.jks
+*.keystore
