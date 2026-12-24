@@ -38,10 +38,6 @@ Taiwan Stock Exchange OpenAPI (TWSE)
 - Unit Tests: 2 passed
 - Android UI Tests: 2 passed
 
-## Demo
-
-YouTube: [Unlisted Demo Video]
-
 ## Developer
 
 Wesley Chiou
